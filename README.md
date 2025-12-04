@@ -51,15 +51,26 @@ Anyone can view:
 ##  Project Structure
 
 voting-system/
+
 ├─ contracts/
+
 │  └─ Voting.sol
+
 ├─ migrations/
+
 │  └─ 1_deploy_voting.js
+
 ├─ test/
+
 │  └─ voting.test.js
+
 ├─ client/ (optional simple UI)
+
 │  └─ index.html
+
 │  └─ app.js
+
 ├─ truffle-config.js
+
 ├─ package.json
 
